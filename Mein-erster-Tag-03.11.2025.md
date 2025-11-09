@@ -18,11 +18,25 @@ Repository clonen
 ## Was ist das Ziel des Projektes
 Das Ziel ist ein Chatbot erstellen der Matehmatisch textbasierte aufgaben lösen kann.
 
+## Vorgehensweise
+Ich mache es schritt für schritt und fange einfach an und erweitere es immer weiter
 
 ## Prompt
 Ein prompt muss konkret sein damit der chatbot die frage versteht und eine gute antwort geben kann.
 Wenn die antwort nicht perfekt ist dann iteriere und sag das es z.b Kindergerechter werden soll.
 
-## meine KI
-Meine KI kann im moment nur einfache subbtraktionen und Additionen lösen
-![alt text](image.png)
+## meine erste Version
+Meine webseite kann im moment einfache subbtraktionen, Additionen, Multiplikationen und divisionen lösen ohne KI sondern direkt im Code.
+Das heisst, die benutzer eingabe wird im Code ausgewert und die entsprechenden mathematischen operationen ausgeführt.
+![alt text](image-1.png)
+
+## Prompt
+erstelle mir ein Chatbot der mir einfache subtraktionen und additionen lösen kann
+
+## Technology
+
+Copilot hat automatisch eine HTML, CSS und Javascript basierte Lösung erstellt.
+
+# Was habe ich gelernt?
+
+Ich habe gelernt, dass Copilot wenn ich ihm nicht alles deteilirt beschreibe was ich will, er selbst er selbs entscheidet welche farben es hat usw.
