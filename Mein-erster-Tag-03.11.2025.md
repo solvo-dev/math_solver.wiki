@@ -16,7 +16,7 @@ Repository clonen
 
 
 ## Was ist das Ziel des Projektes
-Das Ziel ist ein Chatbot erstellen der Matehmatisch textbasierte aufgaben lösen kann.
+Das Ziel ist ein Chatbot mit KI erstellen der Matehmatisch textbasierte aufgaben lösen kann.
 
 ## Vorgehensweise
 Ich mache es schritt für schritt und fange einfach an und erweitere es immer weiter
