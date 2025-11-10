@@ -27,7 +27,7 @@ Wenn die antwort nicht perfekt ist dann iteriere und sag das es z.b Kindergerech
 
 ## meine erste Version
 Meine webseite kann im moment einfache subbtraktionen, Additionen, Multiplikationen und divisionen lösen ohne KI sondern direkt im Code.
-Das heisst, die benutzer eingabe wird im Code ausgewert und die entsprechenden mathematischen operationen ausgeführt.
+Das heisst, die benutzer eingabe wird im Code ausgewert und die entsprechenden mathematischen operationen ausgeführt. Meine erste version kann mir alles vorlesen was er sagt und das machte es so als könnte er sprechen.![alt text](image-3.png)
 ![alt text](image-1.png)
 
 ## Prompt
