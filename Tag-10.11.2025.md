@@ -44,7 +44,14 @@ uv add python-dotenv
 uv add openai
 ```
 
+## Promt
+Ich möchte in Python in Version_2 einen einfachen Chatbot bauen, der mit einem LLM (z. B. GPT-5) arbeitet.
+Erstelle mir Schritt für Schritt:
+1. Eine kurze Beschreibung, wie das Programm funktioniert.
+2. Erklär mir, wie ich meine API-Keys sicher verwalte (.env).
+Nutze dafür am besten die Bibliothek openai und halte den Code minimal, aber sauber strukturiert.
 
-
-
+## Fehler meldung
+Es gab ein fehler, denn ich wollte eigentlich Openai verwenden aber man braucht dazu so ein schlüssen, der aber kostet, deswegen musste ich mir eine andere KI aussuchen.
+Ich wählte Ollama.
 

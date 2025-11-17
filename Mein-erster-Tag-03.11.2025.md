@@ -31,7 +31,7 @@ Das heisst, die benutzer eingabe wird im Code ausgewert und die entsprechenden m
 ![alt text](image-1.png)
 
 ## Prompt
-erstelle mir ein Chatbot der mir einfache subtraktionen und additionen lösen kann
+erstelle mir ein Chatbot der mir einfache subtraktionen, additionen, Multiplikationen und divisionen lösen kann
 
 ## Technology
 
