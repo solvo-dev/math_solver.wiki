@@ -1,4 +1,24 @@
+# Ziel
+Den Chatbot auf deutsch umstellen.
+Ein besseres ollama model finden das spezialisierter ist für Mathematik
+
 # Was habe ich gemacht
+Wir habe schon am sonntag den chatbot erstellt.
+
+## Promt im Code
+Der promt der im Code ist ist sehr wichtig damit der Chatbot auch wirklich deutsch redet
+```
+WICHTIG: Antworte immer auf Deutsch, unabhängig von der Spracheingabe des Nutzers, es sei denn, die Konfiguration fordert ausdrücklich eine andere Sprache.
+```
+Es gibt noch weitere promts im code die sind auch sehr wichtig, weil mit diesen promts kann man einstellen wie 
+
+## Promt um auf deutsch umzustellen
+Starte meine Gradiio app immer auf deutsch. Der Chatverlauf soll auch auf deutsch geführt werden.
+
+## Ollama models spezialiesiert für mathemmatik
+1. wizard-math:latest
+2. wizard-math:7b
+3. wizard-math:13b
 
 ## Chatbot mit Web Frontend erstellen
 
