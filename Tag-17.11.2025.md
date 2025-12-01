@@ -42,3 +42,7 @@ http://127.0.0.1:11434
 ```
 ## Promt
 Verwende anstatt Openai, Ollama mit dieser adresse: http://127.0.0.1:11434
+
+# End ergebnis des heutigen tag
+Der Chatbot läuft jetzt lokal auf meinem PC.
+![alt text](image-6.png)
