@@ -1,11 +1,6 @@
 # Ziel
 Den Chatbot trainieren und ein besseres aber kleines model finden.
 
-# Was habe ich gemacht
-
-
-
-
 # Was habe ich gelernt
 ## Model
 Ein paar Models kann ich nicht lokal laufen lassen da mein Computer zu schwach ist.

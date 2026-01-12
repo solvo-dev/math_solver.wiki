@@ -3,7 +3,7 @@ Den Chatbot auf deutsch umstellen.
 Ein besseres ollama model finden das spezialisierter ist für Mathematik
 
 # Was habe ich gemacht
-Wir habe schon am sonntag den chatbot erstellt.
+Wir habe schon am sonntag den chatbot erstellt, also das er nicht mehr nur lokal läuft, sondern auch auf google.
 
 ## Promt im Code
 Der promt der im Code ist ist sehr wichtig damit der Chatbot auch wirklich deutsch redet
