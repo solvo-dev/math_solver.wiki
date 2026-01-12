@@ -29,7 +29,7 @@ Um Ollama starten können mussten wir im terminal Ollama serve eingeben
 ```powershell
 Ollama serve
 ```
-Dann ist aber eine fehler meldung gekommen
+Dann ist aber diese fehler meldung gekommen:
 ![alt text](image-4.png)
 
 Um den fehler zu beheben haben wir im task Manager nachgeschaut ob Ollama noch im hintergrung lauft
