@@ -10,8 +10,7 @@ Ich habe ollama eingebaut und
 
 
 https://console.groq.com/keys
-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
-
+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
 
 ## Prompt
 Im generierten Promt, wird das {problem} nicht aufgelöst

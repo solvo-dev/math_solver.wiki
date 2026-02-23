@@ -1,6 +1,9 @@
 # Ziel
-1. Er soll Klassifitzieren
-2. Mathe dataset auf deutsch finden und einbauen
+1. Er soll Klassifitzieren.
+2. Mathe dataset auf deutsch finden und einbauen.
+
+# Was habe ich gemacht
+Ich habe eine powerpoint präsentation gestartet.
 
 ## Probleme
 Das klassifitzieren hat nicht richtig funktioniert, weil wir es zu kompliziert gemacht haben, deshalb mussten wir eine neue Version machen und dort hat es Funktioniert.
